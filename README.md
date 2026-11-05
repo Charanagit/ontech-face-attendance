@@ -242,7 +242,7 @@ CREATE INDEX IF NOT EXISTS idx_attendance_emp_date ON attendance(emp_code, check
 **Charana Gunawardana**
 * **Role:** Lead AI & Full-Stack Developer
 * **GitHub:** [@Charanagit](https://github.com/Charanagit)
-* **LinkedIn:** [Charana Gunawardana](https://www.linkedin.com/)
+* **LinkedIn:** [Charana Munasinghe](https://www.linkedin.com/)
 
 ---
 
